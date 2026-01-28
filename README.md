@@ -1,43 +1,79 @@
-# 👋 Obed Ovabor
+# Obed Ovabor
 
-Hi! I’m Obed Ovabor, a Full Stack Developer with 6+ years of experience building mission‑critical web applications. I love turning complex problems into elegant, high‑performing solutions. 🚀💡
+Full Stack Developer with 6+ years of experience building mission-critical web applications. Specialized in building scalable, high-performance solutions across frontend, backend, and DevOps.
 
-- Based in Lagos, Nigeria. Available for senior development roles and exciting, impact‑driven projects. 🌍
-- Core strengths: TypeScript, Laravel, React, and Python with a strong focus on scalable architectures and pixel‑perfect UI/UX. 🧩✨
-- Passionate about cloud, DevOps, and building robust systems that scale. ☁️🛠️
+## About
 
-## 🧭 Career Highlights
-- Built a Staff Access Control System for Nigeria’s largest airport (MMIA) with secure door access and QR authentication. 🏢🔐
-- Led microservices‑based solutions for a leading radiology center, improving reliability and deployment velocity. 🧪⚡
-- experience across backend, frontend, and devops, delivering end‑to‑end value. 🧭🤝
+Based in Lagos, Nigeria. Available for senior development roles and impact-driven projects.
 
-## 🧰 Tech Stack
-- Languages: JavaScript/TypeScript, PHP, Python, HTML5/CSS3
-- Frameworks / Libraries: React, Next.js, Vue.js, Laravel, Django, Rust, Elixir (Phoenix), CodeIgniter, React Native
-- Databases: MySQL, PostgreSQL, MongoDB, Redis
-- DevOps & Cloud: AWS, Google Cloud Platform, Azure; Docker, Kubernetes; CI/CD; Linux
-- Tools: Git (GitHub/GitLab/Bitbucket), monitoring/logging, automated testing
+**Core Technologies:** TypeScript, Laravel, React, Python  
+**Focus Areas:** Scalable architectures, cloud infrastructure, CI/CD pipelines
 
-## 🧑‍💻 Experience (selected roles)
-- Agroease | Mobile Developer and Deputy CTO — Built cross‑platform mobile app with React Native; offline‑first architecture; secure payment integrations; CI/CD with Fastlane. 📱💳
-- Peniwallet | Backend & DevOps Engineer — Scalable TS/Node backend; microservices; container orchestration; CI/CD pipelines; performance optimizations. 🧱🛰️
-- Flyte Technologies | Full Stack Web Developer — React/Redux frontend + Laravel backend; admin dashboards; automated deployments. 🧰🚀
-- SMC DAO | Full Stack Developer — Laravel admin backend; Next.js frontend; web3 payments; UI/UX improvements. 🪙🌐
-- Xcel Radiology | Backend Developer and DevOps Engineer — Python/Django microservices; Azure Pipelines; Dockerization; secure data handling. 🧬☁️
-- Federal Airport Authority of Nigeria | Backend Developer — Staff Access Control system for MMIA; QR authentication; real‑time monitoring. 🛫🛡️
+## Professional Experience
 
-## 🧠 Education
-- Federal University Lokoja — B.Sc. in Computer Science (2024) 📚🎓
+**Agroease** | Mobile Developer and Deputy CTO  
+- Built cross-platform mobile application with React Native
+- Implemented offline-first architecture
+- Integrated secure payment systems
+- Established CI/CD pipelines with Fastlane
 
-## 🌍 Languages
-- English (professional working proficiency) 🗣️📝
+**Peniwallet** | Backend & DevOps Engineer  
+- Developed scalable TypeScript/Node.js backend services
+- Architected microservices-based solutions
+- Implemented container orchestration
+- Built and maintained CI/CD pipelines
+- Performance optimization
 
-## 📬 Contact
-- Email: obedovabor@gmail.com | hello@obedovabor.me
-- Phone: +234 903 518 7118
-- Website: obedovabor.me | xenonwellz 🔗
+**Flyte Technologies** | Full Stack Web Developer  
+- Developed React/Redux frontend applications
+- Built Laravel backend systems
+- Created admin dashboards
+- Implemented automated deployment workflows
 
-## 🤝 Referees
-- Available on request
+**SMC DAO** | Full Stack Developer  
+- Built Laravel admin backend
+- Developed Next.js frontend
+- Integrated web3 payment systems
+- Improved UI/UX
 
-“Always learning, always delivering.” 🚀
+**Xcel Radiology** | Backend Developer and DevOps Engineer  
+- Developed Python/Django microservices
+- Implemented Azure Pipelines
+- Dockerized applications
+- Ensured secure data handling
+
+**Federal Airport Authority of Nigeria** | Backend Developer  
+- Built Staff Access Control System for Murtala Mohammed International Airport (MMIA)
+- Implemented QR authentication
+- Developed real-time monitoring systems
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|-------------|
+| Languages | JavaScript, TypeScript, PHP, Python, HTML5, CSS3 |
+| Frontend | React, Next.js, Vue.js |
+| Backend | Laravel, Django, CodeIgniter |
+| Mobile | React Native |
+| Databases | MySQL, PostgreSQL, MongoDB, Redis |
+| Cloud | AWS, Google Cloud Platform, Azure |
+| DevOps | Docker, Kubernetes, Linux, CI/CD |
+| Tools | Git, GitHub, GitLab, Bitbucket |
+
+## Education
+
+**Federal University Lokoja** — B.Sc. Computer Science (2024)
+
+## Languages
+
+English — Professional working proficiency
+
+## Contact
+
+- **Email:** obedovabor@gmail.com | hello@obedovabor.me
+- **Phone:** +234 903 518 7118
+- **Website:** [obedovabor.me](https://obedovabor.me)
+
+## References
+
+Available upon request
