@@ -34,7 +34,6 @@ Hi! I’m Obed Ovabor, a Full Stack Developer with 6+ years of experience buildi
 
 ## 📬 Contact
 - Email: obedovabor@gmail.com | hello@obedovabor.me
-- Phone: +234 903 518 7118
 - Website: obedovabor.me | xenonwellz 🔗
 
 ## 🤝 Referees
